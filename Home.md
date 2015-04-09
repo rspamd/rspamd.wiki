@@ -1,1 +1,1 @@
-Welcome to the rspamd wiki!
+Visit the [documentation](https://rspamd.com/doc/) rather.
