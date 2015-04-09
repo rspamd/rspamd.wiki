@@ -9,7 +9,10 @@ Rspamd is also available in Debian's [testing](https://packages.debian.org/sourc
 ### Other operating systems
 
 FreeBSD users can install Rspamd from [ports](http://www.freshports.org/mail/rspamd/).
+
 Users of NetBSD (and other systems with pkgsrc) can use [pkgsrc](http://pkgsrc.se/mail/rspamd).
+
+OSX users can install from [MacPorts](https://trac.macports.org/browser/trunk/dports/mail/rspamd/Portfile).
 
 ## Running Rspamd
 
