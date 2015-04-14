@@ -14,14 +14,10 @@ Rspamd's normal worker will by default listen on all interfaces on port 11333. I
 
 This is configured in `rspamd.conf` or `rspamd.sysvinit.conf` on Debian Wheezy & Ubuntu. The config to be modified is shown below (`*` should be replaced with whatever address you would prefer to listen on).
 
-`worker {
-
-    bind_socket = "*:11333";
-
-    .include "$CONFDIR/worker-normal.inc"
-
-}
-`
+    worker {
+        bind_socket = "*:11333";
+        .include "$CONFDIR/worker-normal.inc"
+    }
 
 If you plan to leave this as is you may wish to use a firewall to restrict access to your own machines.
 
