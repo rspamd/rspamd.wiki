@@ -15,9 +15,13 @@ Rspamd's normal worker will by default listen on all interfaces on port 11333. I
 This is configured in `rspamd.conf` or `rspamd.sysvinit.conf` on Debian Wheezy & Ubuntu. The config to be modified is shown below (`*` should be replaced with whatever address you would prefer to listen on).
 
 `worker {
+
     bind_socket = "*:11333";
+
     .include "$CONFDIR/worker-normal.inc"
-}`
+
+}
+`
 
 If you plan to leave this as is you may wish to use a firewall to restrict access to your own machines.
 
@@ -35,4 +39,18 @@ Optionally you may set `enable_password` - if set, data-changing operations (suc
 
 Though Rspamd is free to use for any purpose many of the RBLs used in the default configuration aren't & care should be taken to see that your use cases are not infringing. Notes about specific RBLs follow below (please follow the links for details):
 
-(currently missing)
+[Spamhaus](https://www.spamhaus.org/organization/dnsblusage/) - Commercial use forbidden (see link for definition); Limit of 300k queries or 100k SMTP connections per day
+
+[URIBL](http://uribl.com/about.shtml) - Requires a commercial subscription if 'excessive queries' are sent (numbers unclear).
+
+[SURBL](http://www.surbl.org/usage-policy) - Commercial use forbidden (see link for definition); Limit of 1k users or 250k queries per day
+
+[DNSWL](https://www.dnswl.org/?page_id=9) - Commercial use forbidden (see link for definition); Limit of 100k queries per day
+
+[SpamEatingMonkey](http://spameatingmonkey.com/faq.html#query-limits) - Limit of 100k queries per day or more than 5 queries per second for more than a few minutes
+
+[SORBS](http://www.sorbs.net/general/using.shtml#largesites) - Limit of 100k users or more than 5 messages per second sustained
+
+[Mailspike](http://mailspike.net/usage.html) - Limit of 100k messages or queries per day
+
+[UCEProtect](http://www.uceprotect.net/en/index.php?m=6&s=11) - If you're sending 100k queries or more per day you should use the (free) Rsync service.
