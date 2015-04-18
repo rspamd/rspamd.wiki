@@ -51,6 +51,6 @@ Though Rspamd is free to use for any purpose many of the RBLs used in the defaul
 
 [UCEProtect](http://www.uceprotect.net/en/index.php?m=6&s=11) - If you're sending 100k queries or more per day you should use the (free) Rsync service.
 
-These are configured in `modules.conf` in the rbl{} and surbl{} sections. Detailed documentation for the RBL module is available [here](https://rspamd.com/doc/modules/rbl.html).
+These are configured in `modules.conf` in the `rbl{}` and `surbl{}` sections. Detailed documentation for the RBL module is available [here](https://rspamd.com/doc/modules/rbl.html).
 
 ### Configuring fuzzy worker
