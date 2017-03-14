@@ -11,7 +11,13 @@ These tasks are intended to test the programming and problem solving skills for 
 ## Plugins improvement tasks
 
 * DKIM signing: allow for setting DKIM selector in redis
+* Replies: custom Lua function for people who use neither auth nor reserved ranges
+* RBL module: prefilter mode & forced actions
 
 ## WebUI improvement tasks
 
 ## Core improvement tasks
+
+## Rmilter tasks
+
+* pre-DATA scanning
