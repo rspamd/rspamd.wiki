@@ -8,10 +8,11 @@ These tasks are intended to test the programming and problem solving skills for 
 * Test taskless lua_http
 * Test synchronous redis API
 * Test rspamd_cryptobox keypair generation/signing/verification
-* Test lua_html content extraction 
+* Test lua_html content extraction
    
 ## Plugins improvement tasks
 
+* DMARC: indicate if message was [sampled_out](https://tools.ietf.org/html/rfc7489) in reporting information
 * DKIM signing: allow for setting DKIM selector in redis
 * Replies: custom Lua function for people who use neither auth nor reserved ranges
 * RBL module: prefilter mode & forced actions
