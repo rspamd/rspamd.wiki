@@ -1,0 +1,9 @@
+ - DKIM signing module: allow for setting DKIM selector in redis
+ - Replies: custom Lua function for people who use neither auth nor reserved ranges
+ - RBL module: prefilter mode & forced actions
+ - Rmilter: pre-DATA scanning
+ - Test taskless lua_tcp
+ - Test taskless lua_http
+ - Test synchronous redis API
+ - Test rspamd_cryptobox keypair generation/signing/verification
+ - Test lua_html content extraction
