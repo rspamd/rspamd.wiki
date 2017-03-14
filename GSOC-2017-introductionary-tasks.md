@@ -4,7 +4,9 @@ These tasks are intended to test the programming and problem solving skills for 
 
 ## Tests improvement tasks
 
-* Test taskless lua_tcp                                                                                                                                                                            * Test taskless lua_http                                                                                                                                                                           * Test synchronous redis API
+* Test taskless lua_tcp
+* Test taskless lua_http
+* Test synchronous redis API
 * Test rspamd_cryptobox keypair generation/signing/verification
 * Test lua_html content extraction 
    
