@@ -6,7 +6,7 @@ These tasks are intended to test the programming and problem solving skills for 
 
 * Test taskless lua_tcp
 * Test taskless lua_http
-* Test synchronous redis API
+* Test synchronous redis API (or add functional tests for rspamadm fuzzy_convert / stat_convert)
 * Test rspamd_cryptobox keypair generation/signing/verification
 * Test lua_html content extraction
    
