@@ -1,0 +1,1 @@
+Refer to [tasks labelled gsoc on the issue tracker](https://github.com/vstakhov/rspamd/labels/gsoc).
